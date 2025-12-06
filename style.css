@@ -71,8 +71,42 @@ section {
   grid-template-rows: repeat(auto-fill, minmax(50px, 1fr));
 }
 .block {
+  width: 50px;
+  height: 50px;
   border: 1px solid rgb(49, 40, 40);
+  background: #1e1e1e;
+  border-radius: 50px;   /* your style */
+  transition: background 0.12s ease;
 }
+
+/* Snake body */
+.fill {
+  background: #3bd63b;
+  border: 1px solid #2fa12f;
+  box-shadow:
+    0 0 6px #3bd63b,
+    inset 0 0 6px #2fa12f;
+  border-radius: 50px;
+}
+
+/* Snake head (optional) */
+.fill:first-child {
+  background: #2cd12c;
+  border: 1px solid #24a024;
+  box-shadow:
+    0 0 10px #2cd12c,
+    inset 0 0 8px #24a024;
+}
+
+/* Food */
+.food {
+  border: 1px solid #c52b2b;
+  box-shadow:
+    0 0 10px #ff3f3f,
+    inset 0 0 6px #ff3f3f;
+  border-radius: 50px;
+}
+
 .fill {
   background: var(--fill-color);
 }
